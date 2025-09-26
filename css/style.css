@@ -1,0 +1,109 @@
+  header{
+    justify-content: center;
+    background-color:rgb(209, 66, 9);
+    text-align:center
+  }
+
+#imgheader{
+    height: 35px;
+    width: 35px;
+}
+ 
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;/*define a família da fonte*/
+    margin: 0;/*margem do site*/
+    background-color:#ebefdf/*cinza claro*/
+}
+
+#container{
+    max-width:900px;
+    margin:0 auto;
+    padding: 20px;
+    background-color:rgb(154, 70, 70);
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0,1);
+}
+
+.grid-item{
+    background-color: rgb(249, 210, 210);
+    padding: 20px; /*espaçamento interno*/
+    text-align: center; /*centraliza o texto*/
+}
+
+.header-com-flexbox{
+    display: flex;/*ativa o flexbox*/
+    justify-content: space-between;/*espaça os itens igualmente*/
+    align-items: center;/*alinha os itens verticalmente ao centro*/
+}
+
+#Lanches{
+    text-align: center;
+}
+
+#lanche-container{
+    display: flex;/*ativa do flexbox*/
+    gap: 15px;/*espaçamento entre os itens*/
+ 
+    padding: 10px;/*espaçamento interno*/
+    border-radius: 6px;/*borda arredondada*/
+    margin: 30px;
+}
+ 
+.flex-item{
+    background-color: rgb(154, 70, 70);
+    color: white;
+    padding: 20px;
+    border-radius: 4px;
+    text-align: center;
+    flex: 1;
+}
+
+.texto-item{
+    text-align: justify;
+}
+
+img{
+height: 250px;
+width: 350px;
+border-radius: 10%;
+}
+
+#container2{
+    max-width:95%;
+    margin:0 auto;
+    padding: 10px;
+    background-color:rgb(154, 70, 70);
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0,1);
+}
+
+#sabores{
+    text-align: center;
+}
+
+#geleias{
+    display: flex;/*ativa do flexbox*/
+    gap: 10px;/*espaçamento entre os itens*/
+    padding: 10px;/*espaçamento interno*/
+    border-radius: 6px;/*borda arredondada*/
+    margin: 5px;
+}
+
+h3{
+    text-align: center;
+    color:rgb(249, 210, 210);
+}
+
+.flex-item2{
+    background-color: rgb(202, 132, 132);
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    flex: 1;
+}
+
+#img2{
+height: 170px;
+width: 220px;
+}
